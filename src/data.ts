@@ -1,0 +1,73 @@
+export const data = {
+    banners: [
+        { image: '/assets/banners/choco.jpg', link: ''},
+        { image: '/assets/banners/big.jpg', link: ''},
+        
+    ],
+    products: [
+        {
+            id: 1,
+            image: '/assets/banners/burguer1.png',
+            alt: 'Primeiro banner',
+            info: 'Você vai se apaixonar!',
+            title: 'COLESLAW',
+            description: 'Pão brioche, suculento blend bovino de 150g, queijo mussarela, bacon e uma salada coleslaw com toque agridoce. Uma combinação, simplesmente perfeita.',
+            bg: 'radial-gradient(circle,#BA55D3,#4B0082)',
+        },
+        {
+            id: 2,
+            image: '/assets/banners/burguer2.png',
+            alt: 'Segundo banner',
+            info: 'O Clássico muito bem feito!',
+            title: 'ORIGINAL',
+            description: 'Pão brioche, suculento blend de 150g, queijo mussarela, bacon, alface americano, tomate e maionese da casa.',
+            bg: 'radial-gradient(circle,#4682B4,#2F4F4F)',
+        },
+        {
+            id: 3,
+            image: '/assets/banners/burguer3.png',
+            alt: 'Terceiro banner',
+            info: 'O clássico de Frango!',
+            title: 'CHICKEN CRISPY',
+            description: 'Pão brioche, frango empanado, maionese da casa, bacon, cebola, alface americano, tomate, cream cheese. Nosso Clássico de frango, simplesmente o melhor sanduíche de frango de todos!',
+            bg: 'radial-gradient(circle,#DAA520,#8B4513)',
+        },
+        {
+            id: 4,
+            image: '/assets/banners/burguer4.png',
+            alt: 'quarto banner',
+            info: 'Sabor sem culpa!',
+            title: 'BBQ',
+            description: 'Pão brioche, suculento blend bovino de 150g, queijo cheddar, barbecue, bacons e anéis de cebola bem fritinhos.',
+            bg: 'radial-gradient(circle,#FF6347,#8B4513)',
+        },
+        {
+            id: 5,
+            image: '/assets/banners/burguer5.png',
+            alt: 'Quinto banner',
+            info: ' Para as grandes fomes, um oponente a altura!',
+            title: 'DOUBLE STEAK',
+            description: 'Pão brioche, dois suculentos blendes bovinos de 120g cada, queijo cheddar, bacons, bastante barbecue e onions rings bem fritinhas.',
+            bg: 'radial-gradient(circle,#FF8C00,#FF69B4)',
+        },
+        {
+            id: 6,
+            image: '/assets/banners/burguer6.png',
+            alt: 'sexto banner',
+            info: ' Para se lambuzar!',
+            title: 'AVALANCHE',
+            description: 'Pão Brioche, suculento blend bovino de 150g, uma avalanche de creme de cheddar, cebola caramelizada e bacon picado. ',
+            bg: 'radial-gradient(circle,#FF8C00,#800000)',
+        },
+        {
+            id: 7,
+            image: '/assets/banners/burguer7.png',
+            alt: 'setimo banner',
+            info: 'Quentes emoções!',
+            title: 'RED CRUST',
+            description: 'Pão brioche, suculento blend bovino de 150g, mussarela empanada super crocante, bacon e nosso maravilhoso molho agridoce levemente apimentado.',
+            bg: 'radial-gradient(circle,#FFA500,#2F4F4F)',
+        },
+    ],
+
+}
